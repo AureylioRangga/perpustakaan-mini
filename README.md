@@ -1,3 +1,14 @@
+## Anggota Kelompok
+
+| No | Nama | No. Absen |
+| --- | --- | --- |
+| 1 | Alfatitah Alifia Putri | 3 |
+| 2 | Aureylio Rangga Hazaify M | 5 |
+| 3 | Erinazzahra Kamila Khairunnisa | 6 |
+| 4 | Muhammad Shaikhul Islam | 14 |
+| 5 | Septya Andhita Pradhana | 23 |
+
+
 # Aplikasi Perpustakaan Mini JTI
 
 Aplikasi desktop (Java Swing + PostgreSQL) untuk petugas perpustakaan: mengelola anggota, katalog buku,
