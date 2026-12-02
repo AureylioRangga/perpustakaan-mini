@@ -6,7 +6,7 @@
 | 2 | Aureylio Rangga Hazaify M | 5 |
 | 3 | Erinazzahra Kamila Khairunnisa | 6 |
 | 4 | Muhammad Shaikhul Islam | 14 |
-| 5 | Septya Andhita Pradhana | 23 |
+| 5 | Septya Andhita Pradhana | 23 |      
 
 
 # Aplikasi Perpustakaan Mini JTI
@@ -137,12 +137,3 @@ di `SwingWorker` agar jendela tidak membeku.
 | ![Katalog](screenshots/3-katalog.png) | ![Sirkulasi](screenshots/4-sirkulasi.png) |
 | ![Riwayat](screenshots/5-riwayat.png) | |
 
-## Anggota Kelompok
-
-| No | Nama | NIM | Peran |
-| --- | --- | --- | --- |
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
