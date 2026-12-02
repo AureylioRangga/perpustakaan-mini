@@ -1,0 +1,6 @@
+db.properties
+target/
+*.log
+.vscode/
+.idea/
+*.iml
