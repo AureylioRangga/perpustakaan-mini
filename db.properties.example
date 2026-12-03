@@ -1,5 +1,0 @@
-# Salin file ini menjadi db.properties (di folder utama project), lalu sesuaikan.
-# File db.properties TIDAK boleh di-commit ke GitHub.
-db.url=jdbc:postgresql://localhost:5432/perpustakaan_mini
-db.username=postgres
-db.password=GANTI_DENGAN_PASSWORD_LOKAL
